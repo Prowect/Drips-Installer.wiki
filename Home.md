@@ -2,10 +2,10 @@
 
 ### Einführung
 
-- [Was ist Drips?]()
-- [Installation]()
-- [Konfiguration]()
-- [Aufbau und Struktur]()
+- [Was ist Drips?](Was-ist-Drips%3F)
+- [Installation](Installation)
+- [Konfiguration](Konfiguration)
+- [Aufbau und Struktur](Struktur)
 
 ### Grundlagen
 
